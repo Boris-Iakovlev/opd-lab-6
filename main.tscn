@@ -53,6 +53,12 @@ stream = ExtResource("5_55d8h")
 [node name="DeathSound" type="AudioStreamPlayer" parent="." unique_id=1715684712]
 stream = ExtResource("6_hp1r0")
 
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=1441034711]
+offset_left = 360.0
+offset_top = 59.0
+offset_right = 400.0
+offset_bottom = 99.0
+
 [connection signal="hit" from="Player" to="." method="game_over"]
 [connection signal="timeout" from="MobTimer" to="." method="_on_MobTimer_timeout"]
 [connection signal="timeout" from="ScoreTimer" to="." method="_on_ScoreTimer_timeout"]
