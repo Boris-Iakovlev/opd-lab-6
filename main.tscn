@@ -26,6 +26,7 @@ grow_vertical = 2
 color = Color(0.219608, 0.372549, 0.380392, 1)
 
 [node name="Player" parent="." unique_id=927660131 instance=ExtResource("3_veqnc")]
+speed = 450
 
 [node name="MobTimer" type="Timer" parent="." unique_id=228987391]
 wait_time = 0.5
@@ -37,7 +38,7 @@ wait_time = 2.0
 one_shot = true
 
 [node name="StartPosition" type="Marker2D" parent="." unique_id=568887530]
-position = Vector2(240, 450)
+position = Vector2(300, 0)
 
 [node name="MobPath" type="Path2D" parent="." unique_id=694323229]
 curve = SubResource("1")
